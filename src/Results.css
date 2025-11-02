@@ -1,0 +1,209 @@
+
+.blue-bg {
+  background-color: #042a8a; 
+  height: 25vh;             
+  position: relative;
+}
+.searchbox-container{
+  position: absolute;
+  top: 110px;
+  right: 100px;
+  transform: translate(-50%, -50%);
+  width: 60%;
+}
+
+.results-page {
+  padding: 100px;
+  color: black;
+}
+
+/* --------------------------------------------------------------------------------------------------- */
+
+.results-container {
+  background-color: #f7f8fa; 
+  min-height: 100vh;
+  padding: 40px 120px;
+}
+
+
+.flight-card {
+  position: relative;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin: 20px auto;         /* centers the card horizontally */
+  padding: 35px 30px;
+  transition: box-shadow 0.2s ease;
+  width: 80%;                /* 🔹 reduce width to 80% of container */
+  max-width: 1100px;         /* 🔹 keeps it from being too wide on big screens */
+}
+
+.flight-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+
+.flight-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.route-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.airline-logo {
+  width: 50px;
+  height: 50px;
+  margin-top: -50px;
+  object-fit: contain;
+}
+
+.iata {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+    margin-top: -30px;
+
+}
+
+.time-hour {
+  font-size: 16px;
+  color: black;
+  margin-top: -40px;
+  padding-left: 240px;
+}
+
+.city {
+  color: #555;
+  font-size: 14px;
+}
+
+.gate {
+  font-size: 16px;
+  color:#555;
+  margin-top: 4px;
+}
+
+
+.departure {
+  text-align: center;
+  flex: 1;
+}
+
+.direct-text {
+  color: #f60;
+  font-weight: 600;
+  margin: 3px 0;
+}
+
+.time {
+  font-size: 18px;
+  font-weight:bold;
+}
+
+
+.arrival {
+  text-align: right;
+  flex: 1;
+}
+
+.flight-price {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 9px;
+    margin-top: -30px;
+
+  padding-left: 20px;
+  color: #222;
+}
+
+
+.book-btn {
+    background: #f60;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    height: 40px;
+    width: 100px;
+    padding: 0%;
+    
+}
+
+.book-btn:hover {
+  background-color: #d66a00;
+}
+
+
+
+.flight-details {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #f3f6fa;
+  border-radius: 8px;
+  border-top: 1px solid #eee;
+}
+
+
+.flight-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+
+}
+
+
+
+.dropdown-btn {
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #042a8a;
+  font-size: 22px;
+}
+.dropdown-toggle {
+  position: absolute;
+  bottom: 10px; 
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+.dropdown-details {
+   background-color: #f3f6fa;
+  width: 100%;  
+  height:150px;         
+  max-width: 1100px;      
+  margin: 15px auto 0;    
+  padding: 20px;
+  border-radius: 8px;    
+  box-sizing: border-box;  
+}
+
+.dropdown-logo {
+  width: 60px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.dropdown-middle-row {
+  padding-left: 364px;
+  margin-top: -65px;
+}
+
+.dropdown-bottom-row {
+  padding-left: 364px;
+  margin-top: 10px;
+}
+
+.dropdown-duration {
+  padding-left: 900px;
+  margin-top: -80px;
+}

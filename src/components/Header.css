@@ -1,0 +1,85 @@
+
+.header {
+  background-color: #042a8a;
+  height: 65vh; 
+  color: white;
+  padding: 20px;
+}
+
+.header-short {
+  height: 10vh; 
+}
+
+.logo {
+  width: 90px;       
+  height: 100px;      
+  object-fit: contain; 
+  margin-left: 160px;
+  margin-top: -40px;
+}
+
+ .nav-menu {
+  color: grey;
+  font-size: 19px;
+  font-style: normal;
+  list-style: none;
+  display: flex;
+  gap: 20px; 
+  margin-top: -65px;
+  margin-left: 240px;
+ 
+}
+.nav-menu li a {
+  text-decoration: none;  
+  color: inherit;         
+  cursor: pointer;        
+}
+
+.nav-bar hr {
+  width: 80%;       
+  margin: 10px,10px,10px,10px;  
+  border: 1px solid #ccc;
+}
+
+
+.nav-menu li:hover {
+  color: white;
+  cursor: pointer;
+  
+}
+
+.nav-deals{
+  font-size: 20px;
+  list-style: none;
+  display: flex;
+  gap: 20px; 
+  margin-top: -40px;
+  padding-left: 1150px;
+  color: grey;
+}
+.nav-deals li:hover {
+  color: white;
+  cursor: pointer;
+}
+.nav-deals li a {
+  text-decoration: none;  
+  color: inherit;         
+  cursor: pointer;        
+}
+
+.flag {
+  width: 25px;
+  height: 18px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.badge {
+  background-color: red;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold ;
+  margin-left: 5px;
+}

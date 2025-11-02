@@ -1,0 +1,47 @@
+.thankyou-container {
+  background-color: #22c55e;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.thankyou-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 350px;
+}
+
+.emoji {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #475569;
+  font-size: 15px;
+}
+
+.home-btn {
+  margin-top: 20px;
+  background-color: #22c55e;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  background-color: #16a34a;
+}
